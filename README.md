@@ -83,20 +83,10 @@ const minh = {
 ###
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app?username=minhmuc&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" alt="trophy graph"  />
-</div>
-
-###
-
-<div align="center">
   
-## 🐍 Contribution Snake
+## 🎮 Contribution Pacman
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minhmuc/minhmuc/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/minhmuc/minhmuc/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/minhmuc/minhmuc/output/github-contribution-grid-snake-dark.svg">
-</picture>
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="pacman contribution graph" width="100%" />
 
 </div>
 
