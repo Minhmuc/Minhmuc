@@ -1,24 +1,122 @@
-# 💫 About Me:
-🔭 I’m currently working on M.I.N.H AI<br>🌱 I’m currently learning something<br>💬 Ask me about what?<br>⚡ Fun fact: My Intelligence? Not High(Level up your vigor!)
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A9FEF7&center=true&vCenter=true&width=940&lines=Hey+%F0%9F%91%8B+Welcome+to+my+Profile!;Full+Stack+Developer+%F0%9F%92%BB;AI+Engineer+%F0%9F%A4%96;Always+Learning+New+Things+%F0%9F%9A%80" alt="Typing SVG" />
+</div>
+
+###
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,cpp,java,html,css,js,ts,dotnet,nodejs,react" height="50" alt="tech stack"  />
+</div>
+
+###
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,pytorch,tensorflow,git,github,docker,aws,vscode" height="50" alt="tech stack"  />
+</div>
+
+###
+
+<div align="center">
+  <a href="https://linkedin.com/in/minh-nguyễn-b9ab37371" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+  </a>
+  <a href="https://x.com/Cazzy92929664" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
+  </a>
+  <a href="https://youtube.com/@casulgemo" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
+  </a>
+  <a href="https://facebook.com/minh.anh.29223" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="facebook logo"  />
+  </a>
+  <a href="mailto:nguyenquangminhmn65@gmail.com" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
+  </a>
+</div>
+
+###
+
+<div align="center">
+  
+## 💫 About Me
+
+```typescript
+const minh = {
+    code: ["Python", "C++", "Java", "TypeScript", "JavaScript"],
+    askMeAbout: ["AI/ML", "Web Dev", "Software Engineering"],
+    technologies: {
+        frontEnd: {
+            js: ["React", "Next.js"],
+            css: ["TailwindCSS", "Bootstrap"]
+        },
+        backEnd: {
+            python: ["PyTorch", "TensorFlow", "FastAPI"],
+            js: ["Node.js", "NestJS"]
+        },
+        databases: ["MySQL", "PostgreSQL", "MongoDB"],
+        devOps: ["Docker", "AWS", "Git"],
+        tools: ["Photoshop", "Git", "VS Code"]
+    },
+    currentProject: "M.I.N.H AI 🤖",
+    funFact: "Level up your vigor! 🎮"
+};
+```
+
+</div>
+
+###
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=minhmuc&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=tokyonight&locale=en&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&ring_color=58a6ff" height="180" alt="stats graph"  />
+  <img src="https://streak-stats.demolab.com?user=minhmuc&locale=en&mode=daily&theme=tokyonight&hide_border=true&border_radius=5&date_format=M%20j%5B%2C%20Y%5D&background=0D1117&ring=58A6FF&fire=FF6E00&currStreakLabel=C9D1D9" height="180" alt="streak graph"  />
+</div>
+
+###
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=minhmuc&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="180" alt="languages graph"  />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=minhmuc&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&hide_border=true" height="180" alt="activity graph"  />
+</div>
+
+###
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app?username=minhmuc&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" alt="trophy graph"  />
+</div>
+
+###
+
+<div align="center">
+  
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minhmuc/minhmuc/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/minhmuc/minhmuc/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/minhmuc/minhmuc/output/github-contribution-grid-snake-dark.svg">
+</picture>
+
+</div>
+
+###
 
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/minh.anh.29223) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/minh-nguyễn-b9ab37371) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Cazzy92929664) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@casulgemo) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nguyenquangminhmn65@gmail.com) 
+<div align="center">
+  
+### ✨ Random Dev Quote
+  
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=minhmuc&theme=discord_old_blurple&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=minhmuc&theme=discord_old_blurple&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=minhmuc&theme=discord_old_blurple&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+</div>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
+###
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=minhmuc&limit=5&theme=discord_old_blurple&combine_all_yearly_contributions=true)
+<div align="center">
+  
+<img src="https://komarev.com/ghpvc/?username=minhmuc&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="profile views" />
 
----
-[![](https://visitcount.itsvg.in/api?id=minhmuc&icon=10&color=13)](https://visitcount.itsvg.in)
+### 🔥 Let's Connect and Build Something Amazing! 🚀
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
