@@ -23,7 +23,7 @@
   <a href="https://x.com/Cazzy92929664" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
   </a>
-  <a href="https://youtube.com/@casulgemo" target="_blank">
+  <a href="https://www.youtube.com/@khongphaiming" target="_blank">
     <img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
   </a>
   <a href="https://facebook.com/minh.anh.29223" target="_blank">
