@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A9FEF7&center=true&vCenter=true&width=940&lines=Hey+%F0%9F%91%8B+Welcome+to+my+Profile!;Full+Stack+Developer+%F0%9F%92%BB;AI+Engineer+%F0%9F%A4%96;Always+Learning+New+Things+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A9FEF7&center=true&vCenter=true&width=940&lines=Hey+%F0%9F%91%8B+Welcome+to+my+Profile!;Full+Stack+Developer+%F0%9F%92%BB;AI+Engineer+%F0%9F%A4%96;Anonymous+Mewing+%F0%9F%A5%B8%F0%9F%97%BF;Always+Learning+New+Things+%F0%9F%9A%80" alt="Typing SVG" />
 </div>
 
 ###
@@ -69,15 +69,15 @@ const minh = {
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=minhmuc&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=tokyonight&locale=en&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&ring_color=58a6ff" height="180" alt="stats graph"  />
+  <img src="https://raw.githubusercontent.com/minhmuc/minhmuc/stats-cards/stats.svg" height="180" alt="stats graph"  />
   <img src="https://streak-stats.demolab.com?user=minhmuc&locale=en&mode=daily&theme=tokyonight&hide_border=true&border_radius=5&date_format=M%20j%5B%2C%20Y%5D&background=0D1117&ring=58A6FF&fire=FF6E00&currStreakLabel=C9D1D9" height="180" alt="streak graph"  />
 </div>
 
 ###
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=minhmuc&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="180" alt="languages graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=minhmuc&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&hide_border=true" height="180" alt="activity graph"  />
+  <img src="https://raw.githubusercontent.com/minhmuc/minhmuc/stats-cards/top-langs.svg" height="180" alt="languages graph"  />
+  <img src="https://raw.githubusercontent.com/minhmuc/minhmuc/stats-cards/activity-graph.svg" height="180" alt="activity graph"  />
 </div>
 
 ###

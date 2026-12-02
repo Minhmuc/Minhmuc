@@ -1,0 +1,104 @@
+name: Generate stats cards
+
+# Thay cho các server công cộng đã ngừng (github-readme-stats.vercel.app,
+# github-readme-activity-graph.vercel.app). Ảnh SVG được sinh ngay trong
+# GitHub Actions với đúng tham số style cũ, rồi đẩy lên nhánh `stats-cards`.
+
+on:
+  schedule:
+    - cron: "0 */6 * * *" # mỗi 6 giờ
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+concurrency:
+  group: stats-cards
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      # Tuỳ chọn: tạo secret STATS_TOKEN (PAT có quyền repo + read:user) để đếm
+      # cả repo/commit private. Không có thì dùng GITHUB_TOKEN (chỉ dữ liệu public).
+      CARD_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+      OUT_DIR: stats-dist
+
+    steps:
+      # ---------- Stats card (giữ nguyên query string cũ) ----------
+      - name: Generate stats card
+        # stats-organization/github-readme-stats-action v2.1.1
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
+        with:
+          card: stats
+          core_version: "2.3.1"
+          fail_on_error: "true"
+          options: username=minhmuc&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=tokyonight&locale=en&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&ring_color=58a6ff
+          path: stats-dist/stats.svg
+          token: ${{ env.CARD_TOKEN }}
+
+      # ---------- Top languages card (cùng server cũ nên cũng phải chuyển) ----------
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
+        with:
+          card: top-langs
+          core_version: "2.3.1"
+          fail_on_error: "true"
+          options: username=minhmuc&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9
+          path: stats-dist/top-langs.svg
+          token: ${{ env.CARD_TOKEN }}
+
+      # ---------- Activity graph: chạy mã gốc của Ashutosh00710 trong runner ----------
+      - name: Checkout github-readme-activity-graph (pinned)
+        uses: actions/checkout@v4
+        with:
+          repository: Ashutosh00710/github-readme-activity-graph
+          ref: ac2deae3056472010f5bf38906287edaa84b97d5
+          path: activity-graph
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Generate activity graph
+        working-directory: activity-graph
+        env:
+          TOKEN: ${{ env.CARD_TOKEN }}
+          PORT: "5100"
+        run: |
+          npm ci --omit=dev --ignore-scripts --no-audit --no-fund
+          npx ts-node --transpile-only src/main.ts > server.log 2>&1 &
+          SERVER_PID=$!
+          for i in $(seq 1 60); do
+            curl -s -o /dev/null http://localhost:5100/ && break
+            sleep 1
+          done
+          mkdir -p "$GITHUB_WORKSPACE/$OUT_DIR"
+          curl -sf -o "$GITHUB_WORKSPACE/$OUT_DIR/activity-graph.svg" \
+            "http://localhost:5100/graph?username=minhmuc&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&hide_border=true"
+          kill "$SERVER_PID" || true
+          cat server.log
+
+      - name: Validate SVG files
+        run: |
+          for f in stats.svg top-langs.svg activity-graph.svg; do
+            p="$OUT_DIR/$f"
+            test -s "$p" || { echo "::error::$f rỗng"; exit 1; }
+            grep -q "<svg" "$p" || { echo "::error::$f không phải SVG"; head -c 500 "$p"; exit 1; }
+            echo "$f OK ($(wc -c < "$p") bytes)"
+          done
+
+      - name: Push cards to the stats-cards branch
+        # crazy-max/ghaction-github-pages v3.1.0 (cùng bản với workflow pacman)
+        uses: crazy-max/ghaction-github-pages@c0d7ff0487ee0415efb7f32dab10ea880330b1dd
+        with:
+          target_branch: stats-cards
+          build_dir: stats-dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
