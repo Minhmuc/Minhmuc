@@ -11,7 +11,7 @@
 ###
 
 <div align="center">
-  <img src="./assets/chatgpt.svg" height="50" alt="chatgpt" /><img src="./assets/claude.svg" height="50" alt="claude" /><img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,git,github,docker,aws,vscode" height="50" alt="tech stack"  /><a href="https://store.steampowered.com/" target="_blank"><img src="./assets/steam.svg" height="50" alt="steam" /></a><a href="https://store.steampowered.com/app/730/CounterStrike_2/" target="_blank"><img src="./assets/cs2.svg" height="50" alt="cs2" /></a>
+  <img src="./assets/chatgpt.svg" height="50" alt="chatgpt" /><img src="./assets/claude.svg" height="50" alt="claude" /><img src="./assets/antigravity.svg" height="50" alt="antigravity" /><img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,git,github,docker,aws,vscode" height="50" alt="tech stack"  /><a href="https://store.steampowered.com/" target="_blank"><img src="./assets/steam.svg" height="50" alt="steam" /></a>
 </div>
 
 ###
