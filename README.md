@@ -1,17 +1,17 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A9FEF7&center=true&vCenter=true&width=940&lines=Hey+%F0%9F%91%8B+Welcome+to+my+Profile!;Full+Stack+Developer+%F0%9F%92%BB;AI+Engineer+%F0%9F%A4%96;Anonymous+Mewing+%F0%9F%A5%B8%F0%9F%97%BF;Always+Learning+New+Things+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="./assets/header-glitch.svg" width="940" alt="Typing SVG" />
 </div>
 
 ###
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,cpp,java,html,css,js,ts,dotnet,nodejs,react" height="50" alt="tech stack"  />
+  <img src="https://skillicons.dev/icons?i=py,cpp,java,html,css,js,ts,nodejs,react,fastapi,pytorch,tensorflow" height="50" alt="tech stack"  />
 </div>
 
 ###
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,pytorch,tensorflow,git,github,docker,aws,vscode" height="50" alt="tech stack"  />
+  <img src="./assets/chatgpt.svg" height="50" alt="chatgpt" /><img src="./assets/claude.svg" height="50" alt="claude" /><img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,git,github,docker,aws,vscode" height="50" alt="tech stack"  /><a href="https://store.steampowered.com/" target="_blank"><img src="./assets/steam.svg" height="50" alt="steam" /></a><a href="https://store.steampowered.com/app/730/CounterStrike_2/" target="_blank"><img src="./assets/cs2.svg" height="50" alt="cs2" /></a>
 </div>
 
 ###
@@ -29,7 +29,7 @@
   <a href="https://facebook.com/minh.anh.29223" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="facebook logo"  />
   </a>
-  <a href="mailto:nguyenquangminhmn65@gmail.com" target="_blank">
+  <a href="mailto:nguyenquangminhmn67@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
   </a>
 </div>
@@ -42,22 +42,28 @@
 
 ```typescript
 const minh = {
-    code: ["Python", "C++", "Java", "TypeScript", "JavaScript"],
-    askMeAbout: ["AI/ML", "Web Dev", "Software Engineering"],
+    code: ["Python", "C++", "Java", "TypeScript", "JavaScript", "R"],
+    askMeAbout: ["AI/ML", "LLM Apps", "RAG", "Software Engineering"],
     technologies: {
+        ai: {
+            llm: ["LangChain", "LangGraph", "Dify", "AI Agents"],
+            models: ["ChatGPT", "Claude", "DeepSeek"],
+            rag: ["ChromaDB", "Qdrant", "LanceDB", "E5 + BM25"],
+            ml: ["PyTorch", "TensorFlow", "Pandas"]
+        },
         frontEnd: {
-            js: ["React", "Next.js"],
+            js: ["React", "Electron"],
             css: ["TailwindCSS", "Bootstrap"]
         },
         backEnd: {
-            python: ["PyTorch", "TensorFlow", "FastAPI"],
-            js: ["Node.js", "NestJS"]
+            python: ["FastAPI"],
+            js: ["Node.js"]
         },
         databases: ["MySQL", "PostgreSQL", "MongoDB"],
         devOps: ["Docker", "AWS", "Git"],
         tools: ["Photoshop", "Git", "VS Code"]
     },
-    currentProject: "M.I.N.H AI 🤖",
+    currentFocus: "Building practical AI applications with LLMs & agents 🤖",
     funFact: "Level up your vigor! 🎮"
 };
 ```
